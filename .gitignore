@@ -1,0 +1,28 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# VMAF model files (download separately; can be large)
+vmaf_v*.json
+model/
+vmaf/
+
+# Test media — don't commit video samples
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.m4v
+*.webm
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
